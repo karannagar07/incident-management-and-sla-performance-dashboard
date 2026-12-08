@@ -1,7 +1,7 @@
 
 # incident-management-and-sla-performance-dashboard
 
-📊 Project Overview
+#📊 Project Overview
 
 This project is a Power BI-based Incident & SLA Management Dashboard designed to monitor incident performance, track SLA compliance, analyze operational trends, and support data-driven decision-making. The dashboard provides a comprehensive view of incident management activities and service-level agreement (SLA) performance through interactive visualizations and detailed data tables.
 
@@ -12,7 +12,7 @@ SLA & Incident Performance Analysis Dashboard
 
 Additionally, detailed data tables are integrated below the dashboards, enabling users to perform custom filtering, conditional analysis, and record-level investigation.
 
-🎯 Project Objectives
+#🎯 Project Objectives
 Incident Management Dashboard
 Monitor overall incident volume.
 Track open and closed incidents.
@@ -26,7 +26,9 @@ Identify SLA breaches and violations.
 Analyze violations by priority, category, and assignee.
 Detect performance gaps and improvement opportunities.
 Support timely incident resolution and service excellence.
-🔑 Key Features
+
+
+#🔑 Key Features
 Incident Management Dashboard
 Total Incident Count KPI
 Open Incident Count KPI

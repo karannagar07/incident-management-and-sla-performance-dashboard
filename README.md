@@ -30,6 +30,7 @@ Support timely incident resolution and service excellence.
 
 
 #🔑 Key Features
+
 Incident Management Dashboard
 Total Incident Count KPI
 Open Incident Count KPI
@@ -38,7 +39,9 @@ SLA Compliance Percentage
 Monthly Incident Trend Analysis
 Incident Distribution by Priority
 Incident Status Analysis (Open, Closed, Pending)
+
 Dynamic Filtering using:
+
 Year
 Priority
 SLA Violation Status
@@ -47,7 +50,9 @@ SLA Met vs Breached Analysis
 SLA Violation by Priority
 SLA Violation by Classification
 SLA Violation by Assigned Person
+
 Multi-level Data Filtering:
+
 Year
 Priority
 Status
@@ -81,6 +86,7 @@ DAX (Data Analysis Expressions)
 Microsoft Excel / CSV Dataset
 Data Modeling
 Interactive Slicers & Filters
+
 📂 Dataset Information
 
 The dataset contains incident management records with the following attributes:
@@ -105,14 +111,18 @@ Filter records dynamically.
 Search incident-specific information.
 Analyze trends based on multiple conditions.
 Validate dashboard KPIs against source data.
+
 📌 Business Benefits
+
 Improved incident monitoring.
 Better SLA compliance tracking.
 Faster identification of recurring issues.
 Enhanced operational efficiency.
 Improved service desk performance visibility.
 Data-driven decision-making for management teams.
+
 📸 Dashboard Preview
+
 Incident Management Dashboard
 
 Provides an overview of incident volume, SLA compliance, incident priority distribution, and monthly performance trends.
@@ -122,6 +132,7 @@ SLA & Incident Performance Analysis Dashboard
 Provides detailed investigation of SLA breaches, violation patterns, assignee performance, and classification-based analysis.
 
 🚀 Future Enhancements
+
 Real-time incident monitoring using live data sources.
 Predictive analytics for SLA breach forecasting.
 Automated email alerts for critical incidents.

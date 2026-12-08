@@ -15,17 +15,29 @@ Additionally, detailed data tables are integrated below the dashboards, enabling
 #🎯 Project Objectives
 
 Incident Management Dashboard
+
 Monitor overall incident volume.
+
 Track open and closed incidents.
+
 Identify SLA violations.
+
 Analyze incident distribution by priority and status.
+
 Observe monthly incident trends.
+
 Improve operational visibility and incident resolution tracking.
+
 SLA Performance Dashboard
+
 Measure SLA compliance performance.
+
 Identify SLA breaches and violations.
+
 Analyze violations by priority, category, and assignee.
+
 Detect performance gaps and improvement opportunities.
+
 Support timely incident resolution and service excellence.
 
 

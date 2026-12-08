@@ -44,59 +44,96 @@ Support timely incident resolution and service excellence.
 #🔑 Key Features
 
 Incident Management Dashboard
+
 Total Incident Count KPI
+
 Open Incident Count KPI
+
 SLA Violation Incident KPI
+
 SLA Compliance Percentage
+
 Monthly Incident Trend Analysis
+
 Incident Distribution by Priority
+
 Incident Status Analysis (Open, Closed, Pending)
 
 Dynamic Filtering using:
 
 Year
+
 Priority
+
 SLA Violation Status
+
 SLA & Incident Performance Analysis
+
 SLA Met vs Breached Analysis
+
 SLA Violation by Priority
+
 SLA Violation by Classification
+
 SLA Violation by Assigned Person
 
 Multi-level Data Filtering:
 
 Year
+
 Priority
+
 Status
+
 SLA Violation
+
 Classification
+
 Detailed Incident Records for Drill-Down Analysis
+
 📈 Dashboard KPIs
+
 KPI	Description
+
 Total Incidents	Total number of incidents reported
+
 Open Incidents	Active incidents awaiting resolution
+
 SLA Violation Incidents	Incidents that breached SLA targets
+
 SLA Compliance %	Percentage of incidents resolved within SLA
+
 Closed Incidents	Successfully resolved incidents
+
 Pending Incidents	Incidents currently under processing
+
 📊 Visualizations Used
+
 Incident Dashboard
-KPI Cards
-Line Chart (Monthly Incident Trend)
+
+KPI Cards,
+Line Chart (Monthly Incident Trend),
 Bar Chart (Incidents by Priority)
-Donut Chart (Incidents by Status)
-Interactive Slicers
-SLA Dashboard
-Donut Chart (SLA Compliance vs Breach)
-Bar Charts (Violation Analysis)
-Interactive Filters
+,Donut Chart (Incidents by Status)
+Interactive Slicers,
+SLA Dashboard,
+Donut Chart (SLA Compliance vs Breach),
+Bar Charts (Violation Analysis),
+Interactive Filters,
 Detailed Incident Data Table
+
 🛠️ Tools & Technologies
+
 Power BI Desktop
+
 Power Query
+
 DAX (Data Analysis Expressions)
+
 Microsoft Excel / CSV Dataset
+
 Data Modeling
+
 Interactive Slicers & Filters
 
 📂 Dataset Information
